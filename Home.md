@@ -24,4 +24,11 @@ Bonus feature:
 
 * Players can choose the shape of big-bubble-block (triangle, square, octagon, hexagon, etc)
 
+Implementation Timeline
+* Day 1: 
+* Day 2: 
+* Day 3: 
+* Day 4: 
+* Day 5: 
+
 

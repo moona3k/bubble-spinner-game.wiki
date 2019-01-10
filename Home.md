@@ -25,10 +25,13 @@ Bonus feature:
 * Players can choose the shape of big-bubble-block (triangle, square, octagon, hexagon, etc)
 
 Implementation Timeline
-* Day 1: 
-* Day 2: 
-* Day 3: 
-* Day 4: 
-* Day 5: 
+* Day 1: Create ball class and add appropriate properties of the ball
+* Day 2: Implement code for ball collision
+* Day 3: Implement code for physics of bubble spinner (acceleration, drop, etc)
+* Day 4: Work on CSS and making the layout look nice & pretty
+* Day 5: Work on bonus features
 
-
+Technologies Used
+* HTML 5 Canvas
+* Javascript
+* External library for game sound/audio implementation

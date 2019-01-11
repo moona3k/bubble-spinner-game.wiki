@@ -35,3 +35,8 @@ Technologies Used
 * HTML 5 Canvas
 * Javascript
 * External library for game sound/audio implementation
+
+We will use the browser DOM to display the game.
+The app will user input by handling key events.
+
+
